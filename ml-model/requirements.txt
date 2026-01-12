@@ -1,0 +1,22 @@
+# Core ML libraries
+tensorflow
+torch
+numpy
+pandas
+scikit-learn
+
+# Data processing
+
+# API and web
+requests==2.31.0
+flask==3.0.0
+flask-cors==4.0.0
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+python-dotenv
+pyyaml
+joblib
